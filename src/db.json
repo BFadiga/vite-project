@@ -1,0 +1,28 @@
+{
+    "Sagas": [
+        {
+            "id": 1,
+            "name": "Start of Cell Saga",
+            "description": "The terrible Cell starts his journey",
+            "image": "/images/Cell1.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Interstice of Cell Saga",
+            "description": "The terrible Cell shows his power",
+            "image": "/images/Cell2.jpg"
+        },
+        {
+            "id": 3,
+            "name": "End of Cell Saga",
+            "description": "The terrible Cell begins his onslaught",
+            "image": "/images/Cell3.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Freeza Saga",
+            "description": "The terrifying Freeza transforms!",
+            "image": "/images/Frieza.jpg"
+        }
+    ]
+}

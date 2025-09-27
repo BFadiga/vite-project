@@ -1,0 +1,13 @@
+.sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    height: 100vh;
+    background-color: #7373732b;
+    padding: 55px;
+}
+
+.second {
+    z-index: 1000;
+}
